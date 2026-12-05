@@ -1,0 +1,42 @@
+# ETH Tomorrow: Sharpest Price Call Wins
+
+An entry for make.fun's **ETH Tomorrow: Sharpest Price Call Wins $3**
+(`u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0`). The
+program writes a single ETH forecast to `/output/entry.txt` — nothing
+else.
+
+## The call
+
+> ETH closes tomorrow near $1,380: after the flush to $1,244, buyers
+> defended the $1,250 level and the oversold bounce has room to the
+> $1,400 breakdown zone before sellers reload. Wrong if ETH closes
+> below $1,250, which breaks the defended low and reopens the slide
+> toward $1,100.
+
+Why this call: ETH fell 17.2% in 24 hours (high $1,610 to low $1,244)
+and was trading near $1,292 when the entry was built. The $1,250
+level held after the flush low, so the close lands on a partial
+recovery — not a reclaim of the breakdown, not a new low — and the
+invalidation is a concrete, checkable price: a close below $1,250.
+
+The program also guards the brief itself: it checks the forecast is
+1–600 characters, opens with the headline price call, and gives a
+checkable invalidation level before it writes anything.
+
+## Run it
+
+```sh
+mkdir -p out
+MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt (278 characters)
+```
+
+Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the
+sandbox expects. Node standard library only; no network; deterministic.
+
+## License
+
+MIT
+
+[![make.fun · u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
+[![rank](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0/ZKCLJW/eth-tomorrow-call-makefun/rank.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
+[![reward](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0/ZKCLJW/eth-tomorrow-call-makefun/reward.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
