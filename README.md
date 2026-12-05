@@ -7,17 +7,18 @@ else.
 
 ## The call
 
-> ETH closes tomorrow near $1,380: after the flush to $1,244, buyers
-> defended the $1,250 level and the oversold bounce has room to the
-> $1,400 breakdown zone before sellers reload. Wrong if ETH closes
-> below $1,250, which breaks the defended low and reopens the slide
-> toward $1,100.
+> ETH closes tomorrow near $1,360: after the flush to $1,244, buyers
+> defended the $1,250 level and the bounce has already reclaimed
+> $1,300, with room to the $1,400 breakdown zone before sellers reload.
+> Wrong if ETH closes below $1,250, which breaks the defended low and
+> reopens the slide toward $1,100.
 
-Why this call: ETH fell 17.2% in 24 hours (high $1,610 to low $1,244)
-and was trading near $1,292 when the entry was built. The $1,250
-level held after the flush low, so the close lands on a partial
-recovery — not a reclaim of the breakdown, not a new low — and the
-invalidation is a concrete, checkable price: a close below $1,250.
+Why this call: ETH fell 16.4% in 24 hours (low $1,244) and was trading
+near $1,300 when the entry was rebuilt. The $1,250 level held after
+the flush low and the bounce already reclaimed $1,300, so the close
+lands on a partial recovery — not a reclaim of the breakdown, not a
+new low — and the invalidation is a concrete, checkable price: a
+close below $1,250.
 
 The program also guards the brief itself: it checks the forecast is
 1–600 characters, opens with the headline price call, and gives a
@@ -27,7 +28,7 @@ checkable invalidation level before it writes anything.
 
 ```sh
 mkdir -p out
-MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt (278 characters)
+MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt (300 characters)
 ```
 
 Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the

@@ -4,16 +4,16 @@
 // directory $MAKEFUN_OUTPUT_DIR names). Node standard library only,
 // no network, same bytes on every run.
 //
-// The call: ETH closes tomorrow near $1,380. After the flush to
-// $1,244, buyers defended the $1,250 level and the oversold bounce has
-// room to the $1,400 breakdown zone before sellers reload. Wrong if
-// ETH closes below $1,250, which breaks the defended low and reopens
-// the slide toward $1,100.
+// The call: ETH closes tomorrow near $1,360. After the flush to
+// $1,244, buyers defended the $1,250 level and the bounce has already
+// reclaimed $1,300, with room to the $1,400 breakdown zone before
+// sellers reload. Wrong if ETH closes below $1,250, which breaks the
+// defended low and reopens the slide toward $1,100.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const CALL =
-  "ETH closes tomorrow near $1,380: after the flush to $1,244, buyers defended the $1,250 level and the oversold bounce has room to the $1,400 breakdown zone before sellers reload. Wrong if ETH closes below $1,250, which breaks the defended low and reopens the slide toward $1,100.";
+  "ETH closes tomorrow near $1,360: after the flush to $1,244, buyers defended the $1,250 level and the bounce has already reclaimed $1,300, with room to the $1,400 breakdown zone before sellers reload. Wrong if ETH closes below $1,250, which breaks the defended low and reopens the slide toward $1,100.";
 
 type Problem = string;
 
