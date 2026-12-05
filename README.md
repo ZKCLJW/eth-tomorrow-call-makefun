@@ -13,16 +13,16 @@ else.
 > Wrong if ETH closes below $1,250, which breaks the defended low and
 > reopens the slide toward $1,100.
 
-Why this call: ETH fell 16.4% in 24 hours (low $1,244) and was trading
-near $1,300 when the entry was rebuilt. The $1,250 level held after
-the flush low and the bounce already reclaimed $1,300, so the close
-lands on a partial recovery — not a reclaim of the breakdown, not a
-new low — and the invalidation is a concrete, checkable price: a
-close below $1,250.
+The thinking behind the number: ETH fell 16.4% in 24 hours to a low
+of $1,244, and it was trading near $1,300 when this entry was rebuilt.
+The $1,250 level held after the flush, and the bounce has already
+reclaimed $1,300, so the call is a partial recovery — not a reclaim of
+the breakdown zone, and not a new low. The invalidation is a concrete,
+checkable price: a close below $1,250 breaks the defended low.
 
-The program also guards the brief itself: it checks the forecast is
-1–600 characters, opens with the headline price call, and gives a
-checkable invalidation level before it writes anything.
+Before it writes, the program checks the forecast against the brief:
+1–600 characters, opening with the headline price call, and a
+checkable invalidation level at the end.
 
 ## Run it
 
@@ -31,8 +31,9 @@ mkdir -p out
 MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt (300 characters)
 ```
 
-Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the
-sandbox expects. Node standard library only; no network; deterministic.
+With `MAKEFUN_OUTPUT_DIR` unset it writes to `/output/entry.txt`,
+where the sandbox expects it. Node standard library only, no network
+access, deterministic.
 
 ## License
 
